@@ -57,10 +57,6 @@
 | Project | Description | Link |
 |---|---|---|
 | Personal Portfolio | My developer portfolio and selected work | [Visit](https://arshad.is-a.dev/) |
-| Restaurant App | Restaurant application built with React and Spring Boot | [Live Demo](https://restaurantapp-ochre.vercel.app/) |
-| Tic Tac Toe | Interactive Tic Tac Toe game | [Live Demo](https://tic-tac-toe-game-ashy-psi.vercel.app/) |
-| Student-Teacher Appointment | Appointment booking application | [Live Demo](https://student-teacher-booking-appointment-beta.vercel.app/) |
-| Recipe App | Recipe browsing application | [Live Demo](https://recipe-app-lyart-tau.vercel.app/) |
 
 ---
 
