@@ -17,7 +17,7 @@
 
 ## About Me
 
-- Software Developer at ORO Media Lab.
+- Software Developer at ORO Media Lab
 - Frontend-focused developer interested in building clean and user-friendly web applications.
 - Experienced in React.js, Next.js, TypeScript and WordPress development.
 - Working with PHP and Symfony for backend development.
