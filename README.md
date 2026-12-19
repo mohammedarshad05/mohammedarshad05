@@ -1,4 +1,3 @@
-
 <h1 align="center">Hi, I'm Mohammed Arshad</h1>
 
 <h3 align="center">Software Developer | Frontend-Focused Full-Stack Developer</h3>
