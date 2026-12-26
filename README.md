@@ -63,7 +63,7 @@
 
 ## Connect With Me
 
-- **Portfolio:** (https://mdarshad.pages.dev/)
+- **Portfolio:** https://mdarshad.pages.dev/
 - **LinkedIn:** https://www.linkedin.com/in/mohammad-arshad-a5202a33b/
 - **GitHub:** https://github.com/mohammedarshad05
 
